@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Arvynto Studio — websites, booking systems, web and mobile apps, penetration testing and casino games for licensed operators.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23000000' stroke='%23d4af37' stroke-width='2'/%3E%3Cpath d='M32 13 49 51h-8.4L32 29.6 23.4 51H15L32 13Z' fill='%23d4af37'/%3E%3Cpath d='M25.2 42.4h13.6l1.8 3.8H23.4l1.8-3.8Z' fill='%23000000'/%3E%3C/svg%3E">
+<title>Arvynto Studio — Websites, Apps, Games &amp; Penetration Testing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080d;--panel:#10131d;--panel2:#141826;--line:rgba(255,255,255,.1);--line2:rgba(255,255,255,.18);--text:#f4f6fb;--muted:#a7adbd;--muted2:#7d8496;--lime:#c8f542;--ink:#16210a;--violet:#8b7bff;--cyan:#57d7ff;--pink:#ff7ab6;--gold:#d4af37;--gold2:#f6e27a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(900px 520px at 85% -10%,rgba(139,123,255,.16),transparent 60%),radial-gradient(760px 480px at -10% 22%,rgba(200,245,66,.07),transparent 60%),var(--bg);color:var(--text);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}p{margin:0}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}@media(max-width:560px){.wrap{width:calc(100% - 36px)}}
+header{position:sticky;top:0;z-index:50;background:rgba(7,8,13,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;padding:14px 0}.brand{display:flex;align-items:center;gap:12px;font-family:Sora,sans-serif;font-weight:800;letter-spacing:.24em;margin-right:auto;color:#fff}
+.brand small{display:block;font-family:"JetBrains Mono",monospace;font-size:.6rem;letter-spacing:.46em;color:var(--gold);text-transform:uppercase;margin-top:3px}
+.mark{width:47px;height:47px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#2b2b2b,#000 65%);border:1.5px solid rgba(212,175,55,.85);display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 3px #000,inset 0 0 0 4px rgba(212,175,55,.38)}
+.mark svg{width:25px;height:25px}.nav-links{display:flex;gap:4px}.nav-links a{padding:9px 13px;border-radius:999px;color:var(--muted);font-weight:700;font-size:.94rem}.nav-links a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:800;padding:13px 24px;border:1px solid transparent;min-height:48px;text-align:center}
+.btn-lime{background:var(--lime);color:var(--ink)}.btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line2)}.btn-nav{padding:10px 20px;min-height:42px}
+.burger{display:none;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:12px;width:44px;height:44px;color:var(--text);font-size:20px}
+.mobile-menu{display:none;flex-direction:column;padding:0 0 16px}.mobile-menu a{padding:13px;font-weight:700;color:var(--muted)}.mobile-menu.open{display:flex}
+@media(max-width:860px){.nav-links,.nav .btn-nav{display:none}.burger{display:block}}
+.hero{padding:56px 0 18px;text-align:left;max-width:820px}.badge{display:inline-flex;gap:9px;align-items:center;border:1px solid var(--line2);border-radius:999px;padding:7px 15px;font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.hero h1{font-size:clamp(2.5rem,6vw,4.2rem);font-weight:800;margin:22px 0 18px}.grad{background:linear-gradient(92deg,var(--lime),var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{color:var(--muted);font-size:1.13rem;max-width:42rem}.hero-sub strong{color:var(--text)}
+.ctas{display:flex;flex-wrap:wrap;gap:13px;margin:28px 0 20px}.points{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:.92rem;font-weight:700}.points span:before{content:"✓ ";color:var(--lime)}
+section{padding:64px 0 4px}.sec-head{max-width:44rem;margin-bottom:30px}.kicker{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--lime);margin-bottom:13px}
+.sec-head h2{font-size:clamp(1.9rem,4.4vw,2.8rem);font-weight:800}.sec-head p{color:var(--muted);margin-top:13px}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:820px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:26px}.svc h3{font-size:1.3rem;margin-bottom:9px}.svc p{color:var(--muted)}.svc ul{margin:15px 0;padding-left:20px;color:var(--muted);font-weight:600}.svc li{margin:6px 0}
+.svc-foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}.price-line{font-family:"JetBrains Mono",monospace;font-size:.86rem;color:var(--muted)}.price-line b{font-family:Sora,sans-serif;font-size:1.15rem;color:var(--text)}
+.svc-link{font-weight:800;color:var(--lime)}
+/* demos */
+.demo-box{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:24px;padding:18px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;background:rgba(0,0,0,.32);border:1px solid var(--line);border-radius:14px;padding:5px;margin-bottom:16px}
+.tab{flex:1;min-width:120px;background:transparent;border:0;color:var(--muted);font-weight:800;border-radius:10px;padding:11px 6px;min-height:44px}.tab.active{background:var(--lime);color:var(--ink)}
+.pane{display:none}.pane.active{display:block}.pane-tag{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2);margin-bottom:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.pane-tag b{color:var(--lime)}
+.mock{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:18px;padding:18px}.mock h3{margin-bottom:4px}.sub{color:var(--muted);font-size:.92rem;margin-bottom:14px}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.chip{background:rgba(255,255,255,.05);border:1px solid var(--line2);color:var(--muted);border-radius:999px;padding:8px 15px;font-weight:700;min-height:38px}.chip.sel{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.note{margin-top:12px;color:var(--muted);text-align:center;font-size:.92rem}.note.ok{color:var(--lime);font-weight:800}.full{width:100%}
+.load-box{text-align:center;padding:34px 18px;border:1px dashed var(--line2);border-radius:18px;color:var(--muted)}.load-box h3{color:var(--text);margin-bottom:8px}.load-box .btn{margin-top:16px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}.stat{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:13px}.stat .k{font-family:"JetBrains Mono",monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted2)}.stat .v{font-family:Sora,sans-serif;font-weight:800;font-size:1.3rem}
+.bars{display:flex;align-items:flex-end;gap:8px;height:96px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:14px}.bars i{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,var(--violet),rgba(139,123,255,.25));height:12%;transition:height .9s}.bars i.hot{background:linear-gradient(180deg,var(--lime),rgba(200,245,66,.3))}
+.slot{text-align:center}.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.reel{background:#0a0c13;border:1px solid var(--line2);border-radius:14px;height:92px;display:grid;place-items:center;font-size:2.5rem}.reel.spinning span{animation:blur .12s linear infinite}@keyframes blur{50%{transform:translateY(7px);filter:blur(3px)}}
+.slot-meta{display:flex;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--muted);margin-bottom:14px}.slot-msg{min-height:1.5em;font-weight:800;margin-top:12px;color:var(--muted)}.slot-msg.win{color:var(--lime)}
+/* pentest */
+.ptdemo{background:linear-gradient(180deg,#141414,#0b0b0b);border:1px solid rgba(212,175,55,.55);border-radius:20px;padding:22px}
+.pt-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}.pt-top h3{font-size:clamp(24px,4vw,36px)}.pt-top h3 span{color:var(--gold2)}.pt-top p{color:#b8b2a4;max-width:620px;margin-top:8px}
+.score{width:104px;height:104px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;text-align:center}.score b{font-size:32px;color:var(--gold2);display:block}.score small{font-size:9px;letter-spacing:.14em;color:#b8b2a4}
+.pt-btn{cursor:pointer;border-radius:12px;padding:12px;font-weight:800;border:1px solid #3a3a3a;background:#141414;color:#f5f1e6}.pt-btn:hover{border-color:var(--gold)}.pt-btn:disabled{opacity:.45}
+.pt-biz{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 4px}.pt-toggle,.pt-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+@media(max-width:640px){.pt-biz{grid-template-columns:1fr 1fr}.pt-toggle,.pt-grid{grid-template-columns:1fr}}
+.pt-atk{text-align:left}.pt-atk small{display:block;color:#b8b2a4;font-weight:400;margin-top:4px}.pt-runall{width:100%;border:0;background:linear-gradient(90deg,var(--gold2),var(--gold));color:#111;padding:15px}
+.pt-bar{height:8px;background:#222;border-radius:99px;overflow:hidden;margin:14px 0}.pt-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .4s}
+.pt-term{background:#030503;color:#b7f7c2;border:1px solid #1e3320;border-radius:16px;padding:16px;min-height:150px;white-space:pre-wrap;word-break:break-word;font:13px/1.65 ui-monospace,Menlo,monospace;margin:0}
+.pt-verdict{display:none;margin-top:12px;border-radius:14px;padding:14px;font-weight:800}.pt-finding{border:1px solid #333;border-radius:12px;padding:12px;margin-top:8px;background:#0d0d0d}.pt-finding p{color:#b8b2a4;font-size:14px;margin-top:6px}
+.pt-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.pt-cta a,.pt-cta button{flex:1;min-width:210px;text-align:center;border-radius:12px;padding:14px;font-weight:900}.gold{background:linear-gradient(90deg,var(--gold2),var(--gold));color:#111}
+.pt-sample{display:none;margin-top:14px;border:1px solid rgba(212,175,55,.5);border-radius:16px;padding:18px;background:#0d0d0d}.pt-sample.show{display:block}.pt-sample .row{border-top:1px solid #2a2a2a;padding:11px 0;color:#cfc9b8;font-size:14px}
+/* pricing */
+.price-table{border:1px solid var(--line);border-radius:20px;overflow:hidden}.prow{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;padding:17px 20px;background:rgba(255,255,255,.025);border-bottom:1px solid var(--line);align-items:center}.prow:last-child{border-bottom:0}.prow.head{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2)}
+.prow h3{font-size:1.02rem}.prow p{color:var(--muted);font-size:.9rem}.amt{font-family:Sora,sans-serif;font-weight:800;font-size:1.25rem}.reg{color:var(--muted);font-weight:700}
+@media(max-width:640px){.prow{grid-template-columns:1fr 1fr}.prow .desc{display:none}}
+.price-note{margin-top:18px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}@media(max-width:980px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:rgba(255,255,255,.028);border:1px solid var(--line);border-radius:20px;padding:24px}.step .n{font-family:Sora,sans-serif;font-size:2.4rem;font-weight:800;color:var(--lime)}.step h3{margin:12px 0 8px}.step p{color:var(--muted);font-size:.95rem}
+.faq{max-width:52rem}.faq details{border-bottom:1px solid var(--line)}.faq summary{list-style:none;cursor:pointer;padding:20px 4px;font-family:Sora,sans-serif;font-weight:700;font-size:1.05rem;display:flex;justify-content:space-between;gap:18px}.faq summary::-webkit-details-marker{display:none}.faq p{color:var(--muted);padding:0 4px 20px}
+.final{margin:72px 0 0;text-align:center;padding:60px 26px;border-radius:28px;border:1px solid var(--line2);background:radial-gradient(700px 340px at 50% -20%,rgba(200,245,66,.16),transparent 62%),var(--panel)}
+.final h2{font-size:clamp(2rem,5vw,3.1rem);font-weight:800}.final p{color:var(--muted);margin:16px auto 28px;max-width:36rem}.final .ctas{justify-content:center;margin:0}.small{margin-top:20px!important;font-size:.9rem}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:36px 0 44px}.foot{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}.foot nav{display:flex;flex-wrap:wrap;gap:4px}.foot nav a{padding:9px 13px;color:var(--muted);font-weight:700}
+.foot-note{margin-top:24px;color:var(--muted2);font-size:.86rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:var(--lime);color:var(--ink);font-weight:800;border-radius:999px;padding:13px 24px;z-index:99;opacity:0;visibility:hidden;transition:.3s;max-width:calc(100% - 36px);text-align:center}.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}}
+</style>
+</head>
+<body>
+<header id="siteHeader"><div class="wrap">
+<div class="nav">
+<a class="brand" href="#top" aria-label="Arvynto Studio home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="goldA" x1="4" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f6e27a"/><stop offset=".48" stop-color="#d4af37"/><stop offset="1" stop-color="#a87c1f"/></linearGradient></defs><path d="M12 3 21 20h-4.6L12 10.6 7.6 20H3L12 3Z" fill="url(#goldA)"/><path d="M8.4 16.4h7.2l1.1 2.1H7.3l1.1-2.1Z" fill="#050505"/></svg></span><span>ARVYNTO<small>Studio</small></span></a>
+<nav class="nav-links" aria-label="Main"><a href="#services">Services</a><a href="#demos">Demos</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-lime btn-nav" href="https://www.instagram.com/arvyntostudio/" target="_blank" rel="noopener">Get a free preview</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile"><a href="#services">Services</a><a href="#demos">Demos</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="https://www.instagram.com/arvyntostudio/" target="_blank" rel="noopener" style="color:var(--lime)">Get a free preview →</a></nav>
+</div></header>
+
+<main id="top" class="wrap">
+<div class="hero">
+<span class="badge"><span class="dot"></span> Web · App · Game Development Studio</span>
+<h1>We build <span class="grad">websites, apps, games</span> — and test them like attackers.</h1>
+<p class="hero-sub">Arvynto Studio is a development team for businesses that want more than a pretty page: <strong>booking systems that fill your calendar, apps that run your operations, casino games for licensed operators, and penetration testing before launch.</strong> See a free concept preview before you pay for the build.</p>
+<div class="ctas"><a class="btn btn-lime" href="https://www.instagram.com/arvyntostudio/" target="_blank" rel="noopener">Get a free concept preview →</a><a class="btn btn-ghost" href="#demos">Try the demos</a></div>
+<div class="points"><span>Free preview before you commit</span><span>Founding rates below market</span><span>50% advance, balance on launch</span></div>
+</div>
+
+<section id="services">
+<div class="sec-head"><div class="kicker">What we build</div><h2>One studio for your site, system, game and security.</h2></div>
+<div class="svc-grid">
+<article class="svc"><h3>Websites &amp; Booking Systems</h3><p>Premium business websites and online booking for clinics, salons, studios and service businesses — customers book in under a minute, even after hours.</p><ul><li>Custom, mobile-first, fast</li><li>Service, staff &amp; time-slot selection</li><li>Clear calls-to-action on every page</li></ul><div class="svc-foot"><span class="price-line">business founding <b>$2,900</b> / regular $3,900<br>booking founding <b>$3,900</b> / regular $5,400</span><a class="svc-link" href="#demos">Try booking demo →</a></div></article>
+<article class="svc"><h3>Web, Android &amp; iOS Apps</h3><p>Dashboards, customer portals, internal tools and MVPs for web, Android and iOS — the system behind the website.</p><ul><li>Dashboards, portals &amp; admin panels</li><li>MVP builds to validate fast</li><li>Secure login and access control built in</li></ul><div class="svc-foot"><span class="price-line">app MVP founding <b>$9,900</b> / regular $14,900</span><a class="svc-link" href="#demos">Load app demo →</a></div></article>
+<article class="svc"><h3>Casino Games for Licensed Operators</h3><p>Slot, roulette, blackjack and table-style browser games. Real-money play connects through your licence and payment setup, in markets where it is legal.</p><ul><li>Slots, roulette, cards &amp; dice</li><li>Custom themes for your brand</li><li>Playable demo labelled free-play</li></ul><div class="svc-foot"><span class="price-line">slot founding <b>$14,900</b> / regular $21,900<br>roulette founding <b>$9,900</b> / regular $14,900</span><a class="svc-link" href="#demos">Load casino demo →</a></div></article>
+<article class="svc"><h3>Penetration Testing</h3><p><b>Built by developers. Tested like attackers.</b> Manual, authorized testing with signed permission and agreed scope — clear report, exact fixes, retest. OWASP-aligned.</p><ul><li><b>Level 1 Essential</b> — public websites &amp; booking pages</li><li><b>Level 2 Standard (recommended)</b> — login, data, bookings, payments</li><li><b>Level 3 Advanced</b> — high-value apps &amp; games</li></ul><div class="svc-foot"><span class="price-line">from <b>$790</b> founding / $1,290 regular</span><a class="svc-link" href="#demos">Try security demo →</a></div></article>
+</div>
+</section>
+
+<section id="demos">
+<div class="sec-head"><div class="kicker">Concept demos</div><h2>Try what we build — right here.</h2><p>Concept demos built by our studio. No borrowed client logos, no fake reviews — working builds you can judge yourself.</p></div>
+<div class="demo-box">
+<div class="tabs" role="tablist" aria-label="Choose a demo">
+<button class="tab active" role="tab" aria-selected="true" data-pane="paneBooking" type="button">Booking</button>
+<button class="tab" role="tab" aria-selected="false" data-pane="paneApp" type="button">App</button>
+<button class="tab" role="tab" aria-selected="false" data-pane="paneCasino" type="button">Casino</button>
+<button class="tab" role="tab" aria-selected="false" data-pane="panePentest" type="button">Pentest</button>
+</div>
+
+<div class="pane active" id="paneBooking" role="tabpanel">
+<div class="pane-tag"><span>Concept demo · Booking website</span><b>Pick a slot</b></div>
+<div class="mock"><h3>Book your appointment</h3><p class="sub">Your customers book in under a minute — no phone tag, no missed DMs.</p>
+<div class="chip-row" id="dayChips" aria-label="Choose a day"></div>
+<div class="chip-row" id="timeChips" aria-label="Choose a time"></div>
+<button class="btn btn-lime full" id="bookBtn" type="button">Confirm booking</button>
+<p class="note" id="bookNote" aria-live="polite"></p></div>
+</div>
+
+<div class="pane" id="paneApp" role="tabpanel">
+<div class="pane-tag"><span>Concept demo · Web app dashboard</span><b>Click to load</b></div>
+<div class="load-box" id="appLoadBox"><h3>Business dashboard demo</h3><p>Bookings, revenue and leads in one view. Loads only when you tap — keeps this page fast.</p><button class="btn btn-lime" id="loadAppBtn" type="button">Load app demo</button></div>
+<div id="appDemo" hidden>
+<div class="stat-row"><div class="stat"><div class="k">Bookings</div><div class="v" data-count="128">0</div></div><div class="stat"><div class="k">Revenue</div><div class="v" data-count="9640" data-prefix="$">$0</div></div><div class="stat"><div class="k">New leads</div><div class="v" data-count="47">0</div></div></div>
+<div class="bars" id="bars"><i></i><i></i><i></i><i></i><i></i><i class="hot"></i><i></i></div>
+<p class="note">Dashboards, portals and tools — built around how your business runs.</p>
+</div>
+</div>
+
+<div class="pane" id="paneCasino" role="tabpanel">
+<div class="pane-tag"><span>Concept demo · Casino game for licensed operators</span><b>Free-play demo</b></div>
+<div class="load-box" id="casinoLoadBox"><h3>Arvynto Slots — free-play demo</h3><p>Demo credits only, no real money. Real-money play runs through the operator's licence and payments. Loads only when you tap.</p><button class="btn btn-lime" id="loadCasinoBtn" type="button">Load casino demo</button></div>
+<div id="casinoDemo" hidden><div class="mock slot"><h3>Arvynto Slots</h3><p class="sub">Free-play concept demo for licensed operators.</p>
+<div class="reels"><div class="reel" id="reel0"><span>🍋</span></div><div class="reel" id="reel1"><span>💎</span></div><div class="reel" id="reel2"><span>7️⃣</span></div></div>
+<div class="slot-meta"><span>Demo credits <b id="credits">100</b></span><span>Bet <b>10</b></span><span>Win <b id="lastWin">0</b></span></div>
+<button class="btn btn-lime full" id="spinBtn" type="button">Spin (free-play)</button>
+<p class="slot-msg" id="slotMsg">Match three symbols to win demo credits.</p></div></div>
+</div>
+
+<div class="pane" id="panePentest" role="tabpanel">
+<div class="pane-tag"><span>Interactive demo · Penetration testing</span><b>Weak vs secure build</b></div>
+<div class="ptdemo" aria-label="Interactive penetration testing demo">
+<div class="pt-top"><div><h3>Built by developers. <span>Tested like attackers.</span></h3><p>Safe simulation on our own sample systems. Authorized testing only, with written permission and agreed scope. Build with us and security is built in from day one, then tested, fixed and retested before launch.</p></div>
+<div class="score"><div><b id="wpScore">--</b><small>SECURITY SCORE</small></div></div></div>
+<div class="pt-biz" id="wpBiz" role="group" aria-label="Choose your business type">
+<button class="pt-btn" data-biz="booking" type="button">Booking Business</button>
+<button class="pt-btn" data-biz="store" type="button">Online Store</button>
+<button class="pt-btn" data-biz="app" type="button">App</button>
+<button class="pt-btn" data-biz="game" type="button">Casino Game</button>
+</div>
+<p id="wpBizNote" style="color:#b8b2a4;margin:8px 0 0"></p>
+<div class="pt-toggle"><button class="pt-btn" id="wpWeak" type="button">Typical weak build</button><button class="pt-btn" id="wpSecure" type="button">Arvynto secure build</button></div>
+<div class="pt-grid" id="wpAttacks">
+<button class="pt-btn pt-atk" data-k="idor" type="button">See another customer's booking<small>Change the booking number and open Customer B's appointment</small></button>
+<button class="pt-btn pt-atk" data-k="price" type="button">Change the price<small>Send $1 instead of $120 at checkout</small></button>
+<button class="pt-btn pt-atk" data-k="xss" type="button">Inject script in a note<small>Does code in a booking note run in the admin browser?</small></button>
+<button class="pt-btn pt-atk" data-k="login" type="button">Guess the admin login<small>Repeated password guesses — any lockout?</small></button>
+</div>
+<button class="pt-btn pt-runall" id="wpRunAll" type="button">▶ Run all 4 tests</button>
+<div class="pt-bar" aria-hidden="true"><i id="wpBar"></i></div>
+<pre class="pt-term" id="wpTerm" aria-live="polite"></pre>
+<div class="pt-verdict" id="wpVerdict" aria-live="polite"></div>
+<div id="wpReport"></div>
+<div class="pt-cta">
+<button class="pt-btn" id="wpReset" type="button">Reset demo</button>
+<button class="pt-btn" id="wpSampleBtn" type="button">See a sample security report</button>
+<a class="gold" id="wpBookBtn" href="https://www.instagram.com/arvyntostudio/" target="_blank" rel="noopener">Book a security check</a>
+</div>
+<div class="pt-sample" id="wpSample" aria-live="polite">
+<h3>Sample security report</h3><p style="color:#b8b2a4;margin-top:6px">Plain words, severity, exact fix, then a retest. Sample from our own demo systems; no client data.</p>
+<div class="row"><b style="color:#ffb454">HIGH</b> <b>Broken access control.</b> One customer could open another customer's booking by changing the number.<br><b>Fix:</b> ownership check on the server for every request, then retest.</div>
+<div class="row"><b style="color:#ffb454">HIGH</b> <b>Price manipulation.</b> Checkout trusted a browser-sent price, so $120 could become $1.<br><b>Fix:</b> calculate price, balance and rewards only on the server.</div>
+<div class="row"><b style="color:#f6e27a">MEDIUM</b> <b>Weak login protection.</b> Unlimited password guesses, no lockout.<br><b>Fix:</b> rate limiting, lockout, two-factor authentication.</div>
+<div class="row"><b style="color:#7ee787">RETEST</b> After fixes, the same attacks run again and must be blocked before launch.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="sec-head"><div class="kicker">Founding prices</div><h2>Clear rates, fixed before we start.</h2><p>Starting points — your final quote is fixed before work begins. Free concept preview first.</p></div>
+<div class="price-table">
+<div class="prow head"><span>Build</span><span>Founding</span><span>Regular</span></div>
+<div class="prow"><div><h3>Business Website</h3><p class="desc">Complete, credible online presence</p></div><span class="amt">$2,900</span><span class="reg">$3,900</span></div>
+<div class="prow"><div><h3>Booking Website / System</h3><p class="desc">Clinics, salons &amp; service businesses</p></div><span class="amt">$3,900</span><span class="reg">$5,400</span></div>
+<div class="prow"><div><h3>Web / Android / iOS App MVP</h3><p class="desc">Dashboards, portals and tools</p></div><span class="amt">$9,900</span><span class="reg">$14,900</span></div>
+<div class="prow"><div><h3>Casino Slot Game</h3><p class="desc">For licensed operators</p></div><span class="amt">$14,900</span><span class="reg">$21,900</span></div>
+<div class="prow"><div><h3>Roulette / Table Game</h3><p class="desc">For licensed operators</p></div><span class="amt">$9,900</span><span class="reg">$14,900</span></div>
+<div class="prow"><div><h3>Pentest Level 1 Essential</h3><p class="desc">Public websites &amp; booking pages</p></div><span class="amt">$790</span><span class="reg">$1,290</span></div>
+<div class="prow"><div><h3>Pentest Level 2 Standard</h3><p class="desc">Recommended — login, data, payments</p></div><span class="amt">$2,900</span><span class="reg">$4,900</span></div>
+<div class="prow"><div><h3>Pentest Level 3 Advanced</h3><p class="desc">High-value apps &amp; games</p></div><span class="amt">$4,900+</span><span class="reg">$7,900+</span></div>
+<div class="prow"><div><h3>Quarterly Security Check</h3><p class="desc">Add-on, every quarter</p></div><span class="amt">$149/mo</span><span class="reg">add-on</span></div>
+<div class="prow"><div><h3>Maintenance &amp; Support</h3><p class="desc">Updates and small changes</p></div><span class="amt">$69–$249/mo</span><span class="reg">monthly</span></div>
+</div>
+<p class="price-note"><strong style="color:var(--text)">Payment:</strong> free concept preview first. Approve it, then 50% advance to build and balance on launch. No approval, no payment.</p>
+</section>
+
+<section id="process">
+<div class="sec-head"><div class="kicker">How it works</div><h2>See it before you pay for it.</h2></div>
+<div class="steps">
+<article class="step"><div class="n">01</div><h3>Free preview</h3><p>DM us what you need. We build a free concept preview of your site, booking page, app or game.</p></article>
+<article class="step"><div class="n">02</div><h3>You approve</h3><p>Review it, request changes, get a fixed quote and timeline before anything is paid.</p></article>
+<article class="step"><div class="n">03</div><h3>We build</h3><p>50% advance starts the full build, with progress you can see.</p></article>
+<article class="step"><div class="n">04</div><h3>Launch + support</h3><p>Balance on launch, then optional maintenance at $69–$249/month.</p></article>
+</div>
+</section>
+
+<section id="faq">
+<div class="sec-head"><div class="kicker">Questions</div><h2>Before you message us</h2></div>
+<div class="faq">
+<details><summary>What is the free concept preview, and how does payment work?<span>+</span></summary><p>A working concept of your project — look and core flow — before you pay anything. If you approve it, the full build is 50% advance and 50% on launch, at a quote fixed upfront. If you don't like the preview, you walk away owing nothing.</p></details>
+<details><summary>Do you build casino games for licensed operators?<span>+</span></summary><p>Yes — exactly who we build for, in markets where it is legal. You bring the licence and payment system; we build the game and the real-money side connects through your licensed setup. The slot above is a free-play concept demo.</p></details>
+<details><summary>How does penetration testing work?<span>+</span></summary><p>With your signed written permission and an agreed scope, we manually test login, forms, access control and booking/payment logic — the doors an attacker checks. You get a plain-language report with severity, exact fixes, and a retest. Level 1 Essential suits public sites, Level 2 Standard (recommended) login/data/payments, Level 3 Advanced high-value apps and games.</p></details>
+<details><summary>If you build our product, will it be secure?<span>+</span></summary><p>Security is built in from day one: secure login, access control, input validation, protected APIs and security headers — then the same team tests it like an attacker before launch, fixes and retests. We build secure, test and retest; no honest studio guarantees a product can never be attacked.</p></details>
+</div>
+</section>
+
+<section id="contact">
+<div class="final">
+<h2>Tell us what to build. <span class="grad">We'll show you first — free.</span></h2>
+<p>DM us on Instagram: website, booking system, app, game, or security check. For builds we reply with next steps and a free concept preview; for security checks we confirm scope and written permission first.</p>
+<div class="ctas"><a class="btn btn-lime" href="https://www.instagram.com/arvyntostudio/" target="_blank" rel="noopener">DM @arvyntostudio on Instagram</a><button class="btn btn-ghost" id="copyBtn" type="button">Copy a starter message</button></div>
+<p class="small">Free preview · Fixed quote before you pay · 50% advance, balance on launch</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="foot">
+<a class="brand" href="#top" aria-label="Arvynto Studio home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="goldAFoot" x1="4" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f6e27a"/><stop offset=".48" stop-color="#d4af37"/><stop offset="1" stop-color="#a87c1f"/></linearGradient></defs><path d="M12 3 21 20h-4.6L12 10.6 7.6 20H3L12 3Z" fill="url(#goldAFoot)"/><path d="M8.4 16.4h7.2l1.1 2.1H7.3l1.1-2.1Z" fill="#050505"/></svg></span><span>ARVYNTO<small>Studio</small></span></a>
+<nav aria-label="Footer"><a href="#services">Services</a><a href="#demos">Demos</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="https://www.instagram.com/arvyntostudio/" target="_blank" rel="noopener">Instagram</a></nav>
+</div>
+<div class="foot-note"><span>© <span id="year"></span> Arvynto Studio — websites, apps, games &amp; penetration testing.</span><span>Casino games for licensed operators, where legal. Demos are concept / free-play.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,c){return (c||document).querySelector(s)};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+$("#year").textContent=new Date().getFullYear();
+var burger=$("#burger"),menu=$("#mobileMenu");
+burger.addEventListener("click",function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o?"true":"false")});
+$$("a",menu).forEach(function(a){a.addEventListener("click",function(){menu.classList.remove("open");burger.setAttribute("aria-expanded","false")})});
+/* tabs */
+$$(".tab").forEach(function(tab){tab.addEventListener("click",function(){
+$$(".tab").forEach(function(t){t.classList.remove("active");t.setAttribute("aria-selected","false")});
+tab.classList.add("active");tab.setAttribute("aria-selected","true");
+$$(".pane").forEach(function(p){p.classList.remove("active")});
+document.getElementById(tab.getAttribute("data-pane")).classList.add("active");
+})});
+/* booking */
+var days=["Today","Tomorrow","Fri","Sat","Mon"],times=["9:00 AM","10:30 AM","12:00 PM","2:00 PM","4:30 PM","6:00 PM"];
+var selDay=days[1],selTime=times[1];
+function chipRow(el,items,selected,onPick){el.innerHTML="";items.forEach(function(item){var b=document.createElement("button");b.type="button";b.className="chip"+(item===selected?" sel":"");b.textContent=item;b.addEventListener("click",function(){onPick(item)});el.appendChild(b)})}
+function resetNote(){var n=$("#bookNote");n.className="note";n.textContent="Selected: "+selDay+" at "+selTime+" — tap confirm."}
+function renderChips(){chipRow($("#dayChips"),days,selDay,function(d){selDay=d;renderChips();resetNote()});chipRow($("#timeChips"),times,selTime,function(t){selTime=t;renderChips();resetNote()})}
+renderChips();resetNote();
+$("#bookBtn").addEventListener("click",function(){var n=$("#bookNote");n.className="note ok";n.textContent="✓ Booked for "+selDay+" at "+selTime+". That's how easy it is for your customers."});
+/* app click-to-load */
+$("#loadAppBtn").addEventListener("click",function(){
+$("#appLoadBox").hidden=true;$("#appDemo").hidden=false;
+var heights=[42,58,50,72,64,96,55];
+$$("#bars i").forEach(function(bar,i){setTimeout(function(){bar.style.height=heights[i]+"%"},90*i)});
+$$("[data-count]").forEach(function(el){var target=parseInt(el.getAttribute("data-count"),10),prefix=el.getAttribute("data-prefix")||"",start=null;
+function tick(ts){if(!start)start=ts;var p=Math.min((ts-start)/1100,1),e=1-Math.pow(1-p,3);el.textContent=prefix+Math.round(target*e).toLocaleString("en-US");if(p<1)requestAnimationFrame(tick)}
+requestAnimationFrame(tick)});
+});
+/* casino click-to-load */
+$("#loadCasinoBtn").addEventListener("click",function(){$("#casinoLoadBox").hidden=true;$("#casinoDemo").hidden=false});
+var symbols=["🍋","🍒","🔔","💎","⭐","7️⃣"],payouts={"7️⃣":500,"💎":300,"⭐":200,"🔔":150,"🍒":100,"🍋":80};
+var credits=100,spinning=false,reels=[$("#reel0"),$("#reel1"),$("#reel2")];
+function randSym(){return symbols[Math.floor(Math.random()*symbols.length)]}
+$("#spinBtn").addEventListener("click",function(){
+if(spinning)return;var msg=$("#slotMsg");
+if(credits<10){credits=100;$("#credits").textContent=credits;msg.className="slot-msg";msg.textContent="Fresh 100 demo credits added — on the house.";return}
+spinning=true;credits-=10;$("#credits").textContent=credits;$("#lastWin").textContent="0";
+msg.className="slot-msg";msg.textContent="Spinning…";this.disabled=true;
+var btn=this,finals=[randSym(),randSym(),randSym()];
+reels.forEach(function(reel,i){reel.classList.add("spinning");var iv=setInterval(function(){reel.firstElementChild.textContent=randSym()},80);
+setTimeout(function(){clearInterval(iv);reel.classList.remove("spinning");reel.firstElementChild.textContent=finals[i];if(i===2)settle(finals,btn)},650+i*320)});
+});
+function settle(finals,btn){spinning=false;btn.disabled=false;var win=0,msg=$("#slotMsg");
+if(finals[0]===finals[1]&&finals[1]===finals[2])win=payouts[finals[0]];
+else if(finals[0]===finals[1]||finals[1]===finals[2]||finals[0]===finals[2])win=20;
+if(win>0){credits+=win;$("#credits").textContent=credits;$("#lastWin").textContent=win;msg.className="slot-msg win";msg.textContent="You won "+win+" demo credits!"}
+else{msg.className="slot-msg";msg.textContent=credits<10?"Out of credits — tap Spin for a free refill.":"No match this time. Spin again?"}}
+/* copy starter */
+var toast=$("#toast"),toastTimer=null;
+function showToast(t){toast.textContent=t;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove("show")},3200)}
+$("#copyBtn").addEventListener("click",function(){
+var text="Hi Arvynto Studio! I need: [website / booking system / app / game / security check]. My business is: [name + city].";
+function fallback(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");showToast("Starter message copied — paste it into our Instagram DMs.")}catch(e){showToast("Copy didn't work here — DM @arvyntostudio instead.")}document.body.removeChild(ta)}
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(function(){showToast("Starter message copied — paste it into our Instagram DMs.")},fallback);else fallback();
+});
+})();
+</script>
+<script>
+(function(){
+var secure=false,running=false,run=0,blocked=0,findings=0;
+var term=document.getElementById('wpTerm'),report=document.getElementById('wpReport');if(!term)return;
+var tests={
+idor:{t:'Broken access control (IDOR)',sev:'HIGH',weak:['GET /booking/B-2048 as Customer A','Server returns Customer B booking: name, phone, treatment.','RESULT: VULNERABLE — private data exposed.'],secure:['GET /booking/B-2048 as Customer A','Server checks ownership: belongs to Customer B.','RESULT: BLOCKED — 403, no data returned.'],f:'One customer could open another customer booking. Fix: ownership check on the server for every request.'},
+price:{t:'Price manipulation',sev:'HIGH',weak:['POST /checkout price=1 (real $120)','Server trusts the browser and confirms.','RESULT: VULNERABLE — paid $1 instead of $120.'],secure:['POST /checkout price=1 (real $120)','Server loads $120 from its own records.','RESULT: BLOCKED — correct price charged.'],f:'Price was trusted from the browser. Fix: calculate price and balance only on the server.'},
+xss:{t:'Cross-site scripting (XSS)',sev:'MEDIUM',weak:['Note saved with script code.','Admin opens the list…','RESULT: VULNERABLE — script runs in admin browser.'],secure:['Note saved with script code.','Note is rendered as plain text.','RESULT: BLOCKED — code cannot run.'],f:'User input could carry script. Fix: escape input everywhere and add security headers.'},
+login:{t:'Weak login protection',sev:'MEDIUM',weak:['50 password guesses on admin…','No lockout, no delay, no alert.','RESULT: VULNERABLE — guessing continues all night.'],secure:['Repeated password guesses on admin…','Rate limit triggers, owner is alerted.','RESULT: BLOCKED — guessing stopped early.'],f:'Login allowed unlimited guesses. Fix: rate limiting, lockout and two-factor login.'}};
+function line(x){term.textContent+='\n'+x;term.scrollTop=term.scrollHeight}
+function stats(){document.getElementById('wpBar').style.width=Math.min(100,run*25)+'%';
+document.getElementById('wpScore').textContent=run?Math.round(blocked/run*100):'--';
+var v=document.getElementById('wpVerdict');
+if(run>=4){v.style.display='block';if(blocked>=4){v.style.background='rgba(126,231,135,.12)';v.style.border='1px solid #7ee787';v.textContent='Verdict: all 4 attacks blocked. Secure build — confirmed by retest.'}else{v.style.background='rgba(255,107,107,.12)';v.style.border='1px solid #ff6b6b';v.textContent='Verdict: '+findings+' weakness(es) found. A real report gives the exact fix for each, then we retest until blocked.'}}}
+function setMode(s){secure=s;var w=document.getElementById('wpWeak'),c=document.getElementById('wpSecure');
+w.style.background=s?'#141414':'linear-gradient(90deg,#f6e27a,#d4af37)';w.style.color=s?'#f5f1e6':'#111';
+c.style.background=s?'linear-gradient(90deg,#f6e27a,#d4af37)':'#141414';c.style.color=s?'#111':'#f5f1e6'}
+document.getElementById('wpWeak').addEventListener('click',function(){setMode(false)});
+document.getElementById('wpSecure').addEventListener('click',function(){setMode(true)});
+function runTest(key,done){if(running){if(done)done();return}running=true;
+var btns=document.querySelectorAll('#wpAttacks .pt-atk');btns.forEach(function(b){b.disabled=true});
+var t=tests[key];line('\n$ test: '+t.t+' ['+(secure?'secure build':'weak build')+']');
+var steps=secure?t.secure:t.weak;
+steps.forEach(function(x,i){setTimeout(function(){line('  '+x)},420*(i+1))});
+setTimeout(function(){run++;if(secure)blocked++;else findings++;stats();
+var d=document.createElement('div');d.className='pt-finding';
+var b=document.createElement('b');b.textContent=(secure?'PASS · BLOCKED · ':'')+t.sev+' · '+t.t;b.style.color=secure?'#7ee787':'#ffb454';
+var p=document.createElement('p');p.textContent=t.f;d.appendChild(b);d.appendChild(p);report.prepend(d);
+running=false;btns.forEach(function(b){b.disabled=false});if(done)done()},420*steps.length+220)}
+document.querySelectorAll('#wpAttacks .pt-atk').forEach(function(b){b.addEventListener('click',function(){runTest(b.dataset.k)})});
+document.getElementById('wpRunAll').addEventListener('click',function(){var keys=['idor','price','xss','login'],i=0;(function next(){if(i>=keys.length)return;runTest(keys[i++],function(){setTimeout(next,250)})})()});
+document.getElementById('wpReset').addEventListener('click',function(){run=0;blocked=0;findings=0;report.innerHTML='';
+document.getElementById('wpVerdict').style.display='none';stats();setMode(false)});
+setMode(false);
+window.__wpReset=document.getElementById('wpReset');
+})();
+</script>
+<script>
+(function(){
+var biz={
+booking:{name:'Booking Business',note:'Showing a sample booking app — appointments, customer data and checkout price.',target:'sample-booking.demo',labels:[["See another customer's booking","Change the booking number and open Customer B's appointment"],["Change the price","Send $1 instead of $120 at checkout"],["Inject script in a note","Does code in a booking note run in the admin browser?"],["Guess the admin login","Repeated password guesses — any lockout?"]]},
+store:{name:'Online Store',note:'Showing a sample online store — customer orders, cart totals and admin access.',target:'sample-store.demo',labels:[["See another customer's order","Change the order number and open Customer B's order and address"],["Change the cart total","Send a lower total than the real cart value at checkout"],["Inject script in a review","Does code in a product review run in another shopper's browser?"],["Guess the store admin login","Repeated password guesses — any lockout?"]]},
+app:{name:'App',note:'Showing a sample app — user accounts, private data and in-app payments.',target:'sample-app.demo',labels:[["See another user's data","Change the user ID in the API and read someone else's profile"],["Change the payment amount","Send a smaller amount than the real price from the app"],["Inject script in a message","Does code in a message run in another user's app?"],["Guess an account password","Repeated password guesses — any lockout?"]]},
+game:{name:'Casino Game',note:'Showing a sample casino game for licensed operators — balances, bets and rewards.',target:'sample-game.demo',labels:[["See another player's account","Change the player ID and open someone else's balance and history"],["Change the bet or payout","Send a bigger payout than the game result allows"],["Inject script in a username","Does code in a player name run in the operator dashboard?"],["Guess the operator login","Repeated password guesses — any lockout?"]]}
+};
+var btns=document.querySelectorAll('#wpBiz .pt-btn'),atk=document.querySelectorAll('#wpAttacks .pt-atk');
+var note=document.getElementById('wpBizNote'),term=document.getElementById('wpTerm');
+var selected='booking';
+function choose(k){var b=biz[k];if(!b)return;selected=k;
+btns.forEach(function(x){var on=x.dataset.biz===k;x.style.background=on?'linear-gradient(90deg,#f6e27a,#d4af37)':'#141414';x.style.color=on?'#111':'#f5f1e6'});
+atk.forEach(function(a,i){a.childNodes[0].textContent=b.labels[i][0];a.querySelector('small').textContent=b.labels[i][1]});
+note.textContent=b.note;
+var reset=document.getElementById('wpReset');if(reset)reset.click();
+if(term)term.textContent='$ arvynto-pentest --target '+b.target+' --authorized\nScope confirmed. Choose a test…'}
+btns.forEach(function(x){x.addEventListener('click',function(){choose(x.dataset.biz)})});
+choose('booking');
+var sb=document.getElementById('wpSampleBtn'),sp=document.getElementById('wpSample');
+if(sb&&sp)sb.addEventListener('click',function(){sp.classList.toggle('show');sb.textContent=sp.classList.contains('show')?'Hide sample report':'See a sample security report'});
+var book=document.getElementById('wpBookBtn');
+if(book)book.addEventListener('click',function(){
+var text='Hi Arvynto Studio! I want a security check for my '+biz[selected].name+'. My business is: [name + city].';
+function fallback(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta)}
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(function(){},fallback);else fallback();
+});
+})();
+</script>
+</body>
+</html>
