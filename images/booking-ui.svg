@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+<rect width="1200" height="900" fill="#0c3a35"/>
+<circle cx="1050" cy="90" r="300" fill="#14524b"/><circle cx="90" cy="830" r="260" fill="#123f39"/>
+<rect x="330" y="60" width="540" height="780" rx="46" fill="#fbf5ec"/>
+<rect x="330" y="60" width="540" height="128" rx="46" fill="#14524b"/>
+<text x="382" y="122" font-family="Georgia,serif" font-size="42" fill="#fbf5ec">Book appointment</text>
+<text x="382" y="162" font-family="Arial" font-size="24" fill="#cfe3dc">Choose a service and time</text>
+<text x="382" y="248" font-family="Arial" font-size="22" font-weight="bold" fill="#68796f">SERVICE</text>
+<rect x="382" y="268" width="200" height="62" rx="31" fill="#14524b"/>
+<text x="482" y="308" font-family="Arial" font-size="25" fill="#fff" text-anchor="middle">Consultation</text>
+<rect x="598" y="268" width="150" height="62" rx="31" fill="#fff8ee" stroke="#efdfca"/>
+<text x="673" y="308" font-family="Arial" font-size="25" fill="#173a36" text-anchor="middle">Premium</text>
+<rect x="382" y="348" width="150" height="62" rx="31" fill="#fff8ee" stroke="#efdfca"/>
+<text x="457" y="388" font-family="Arial" font-size="25" fill="#173a36" text-anchor="middle">Express</text>
+<rect x="548" y="348" width="150" height="62" rx="31" fill="#fff8ee" stroke="#efdfca"/>
+<text x="623" y="388" font-family="Arial" font-size="25" fill="#173a36" text-anchor="middle">Deluxe</text>
+<text x="382" y="472" font-family="Arial" font-size="22" font-weight="bold" fill="#68796f">DATE</text>
+<g font-family="Arial" font-size="26" text-anchor="middle">
+<rect x="382" y="492" width="86" height="76" rx="18" fill="#fff8ee" stroke="#efdfca"/><text x="425" y="540" fill="#173a36">12</text>
+<rect x="484" y="492" width="86" height="76" rx="18" fill="#bf7d92"/><text x="527" y="540" fill="#fff">13</text>
+<rect x="586" y="492" width="86" height="76" rx="18" fill="#fff8ee" stroke="#efdfca"/><text x="629" y="540" fill="#173a36">14</text>
+<rect x="688" y="492" width="86" height="76" rx="18" fill="#fff8ee" stroke="#efdfca"/><text x="731" y="540" fill="#173a36">15</text>
+</g>
+<text x="382" y="632" font-family="Arial" font-size="22" font-weight="bold" fill="#68796f">TIME</text>
+<g font-family="Arial" font-size="25" text-anchor="middle">
+<rect x="382" y="652" width="124" height="58" rx="29" fill="#fff8ee" stroke="#efdfca"/><text x="444" y="690" fill="#173a36">10:00</text>
+<rect x="522" y="652" width="124" height="58" rx="29" fill="#14524b"/><text x="584" y="690" fill="#fff">11:30</text>
+<rect x="662" y="652" width="124" height="58" rx="29" fill="#fff8ee" stroke="#efdfca"/><text x="724" y="690" fill="#173a36">2:00</text>
+</g>
+<rect x="382" y="744" width="436" height="66" rx="33" fill="#14524b"/>
+<text x="600" y="788" font-family="Arial" font-size="27" font-weight="bold" fill="#fff" text-anchor="middle">Confirm booking &#10003;</text>
+</svg>
