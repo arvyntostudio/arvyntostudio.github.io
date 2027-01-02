@@ -1047,6 +1047,24 @@
     footer .logo{width:216px}
     .footer-legal{flex-direction:column}
   }
+
+  /* live concept video backgrounds */
+  .demo-card .demo-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;
+    opacity:0;transition:opacity .8s ease;pointer-events:none;background:#050505}
+  .demo-card .demo-video.playing{opacity:1}
+  .demo-card .dshade{z-index:1;background:linear-gradient(0deg,rgba(5,5,5,.96) 6%,rgba(5,5,5,.55) 46%,rgba(5,5,5,.12) 72%,rgba(5,5,5,.28))}
+  body.motion-off .demo-video{display:none !important}
+  @media (prefers-reduced-motion:reduce){.demo-card .demo-video{display:none !important}}
+
+  .alive-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease;pointer-events:none;background:#050505}
+  .alive-video.playing{opacity:1}
+  .hero-video{z-index:0}
+  .world-scene .alive-video{z-index:0}
+  .world-scene:has(.alive-video.playing) .subject{opacity:0}
+  .shield-frame{position:relative}
+  .shield-frame .alive-video{z-index:0}
+  body.motion-off .alive-video{display:none !important}
+  @media (prefers-reduced-motion:reduce){.alive-video{display:none !important}}
 </style>
 </head>
 <body>
@@ -1134,6 +1152,7 @@
 <!-- ================= HERO ================= -->
 <div class="hero" id="top">
   <div class="hero-bg" data-depth="10" aria-hidden="true"></div>
+  <video class="alive-video hero-video" muted loop playsinline preload="none" poster="videos/hero-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/hero.mp4" type="video/mp4"></video>
   <div class="hero-shade" aria-hidden="true"></div>
   <canvas id="dust" aria-hidden="true"></canvas>
   <div class="beam" aria-hidden="true"></div>
@@ -1262,6 +1281,7 @@
     <!-- WEB: living storefront — product turning under a halo, cards floating -->
     <div class="world-scene scene-web on" data-scene="0">
       <img decoding="async" loading="lazy" src="images/img-03-5d43576095.webp" alt="A floating glass browser window showing a luxury product website, golden perfume bottle on a glowing pedestal, light ribbons flowing out of the screen" />
+      <video class="alive-video" muted loop playsinline preload="none" poster="videos/web-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/web.mp4" type="video/mp4"></video>
       <div class="subject" aria-hidden="true"></div>
       <div class="scene-fx" aria-hidden="true">
         <span class="halo"></span>
@@ -1273,6 +1293,7 @@
     <!-- APP: living phones — notifications pop in sequence -->
     <div class="world-scene scene-app" data-scene="1">
       <img decoding="async" src="images/img-04-b4f3c3700a.webp" alt="Three floating smartphones with glowing golden app screens — booking calendar, charts and messages — notification orbs orbiting around them" loading="lazy" />
+      <video class="alive-video" muted loop playsinline preload="none" poster="videos/app-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/app.mp4" type="video/mp4"></video>
       <div class="subject" aria-hidden="true"></div>
       <div class="scene-fx" aria-hidden="true">
         <span class="notif n1"><span class="nic">✓</span><span><small>Booking</small><strong>New appointment confirmed</strong></span></span>
@@ -1283,6 +1304,7 @@
     <!-- AUTOMATION: living flow — replies, reminders and bookings run themselves -->
     <div class="world-scene scene-automation" data-scene="2">
       <img decoding="async" src="images/img-05-39e6c7e8e6.webp" alt="A smartphone on a golden pedestal connected by glowing light trails to floating glass panels for bookings, messages and reminders" loading="lazy" />
+      <video class="alive-video" muted loop playsinline preload="none" poster="videos/automation-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/automation.mp4" type="video/mp4"></video>
       <div class="subject" aria-hidden="true"></div>
       <div class="scene-fx" aria-hidden="true">
         <span class="glass-pill p1"><span class="pulse-dot"></span> Instant reply <b>✓</b></span>
@@ -1293,6 +1315,7 @@
     <!-- CASINO: living lounge — orbit ring of orbs, chips flipping -->
     <div class="world-scene scene-casino" data-scene="3">
       <img decoding="async" src="images/img-06-902fe26c94.webp" alt="A luxury black and gold casino lounge with a glowing roulette wheel, floating playing cards and poker chips spiraling under an orbit ring of golden orbs" loading="lazy" />
+      <video class="alive-video" muted loop playsinline preload="none" poster="videos/casino-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/casino.mp4" type="video/mp4"></video>
       <div class="subject" aria-hidden="true"></div>
       <div class="subject wheel" aria-hidden="true"></div>
       <div class="scene-fx" aria-hidden="true">
@@ -1307,6 +1330,7 @@
     <!-- SECURITY: living pentest — shield scanning, threats blocked -->
     <div class="world-scene scene-security" data-scene="4">
       <img decoding="async" src="images/img-07-876d1244c7.webp" alt="A radiant golden shield of circuit light with a glowing keyhole, scanning light sweeping across it" loading="lazy" />
+      <video class="alive-video" muted loop playsinline preload="none" poster="videos/security-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/security.mp4" type="video/mp4"></video>
       <div class="subject" aria-hidden="true"></div>
       <div class="scene-fx" aria-hidden="true">
         <div class="scan-grid"></div>
@@ -1470,6 +1494,7 @@
     <div class="demo-grid">
       <article class="demo-card alive-card reveal">
         <img loading="lazy" decoding="async" src="images/booking-ui.svg" alt="Booking system interface: choose a service, date and time, then confirm the appointment" />
+        <video class="demo-video" muted loop playsinline preload="none" poster="videos/booking-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/booking.mp4" type="video/mp4"></video>
         <div class="dshade" aria-hidden="true"></div><div class="beam" aria-hidden="true"></div>
         <span class="demo-live"><span class="pulse-dot" aria-hidden="true"></span> Live concept</span>
         <div class="demo-body">
@@ -1480,6 +1505,7 @@
       </article>
       <article class="demo-card alive-card reveal">
         <img decoding="async" src="images/img-04-b4f3c3700a.webp" alt="Three floating smartphones with glowing golden app screens for bookings, charts and messages" loading="lazy" />
+        <video class="demo-video" muted loop playsinline preload="none" poster="videos/app-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/app.mp4" type="video/mp4"></video>
         <div class="dshade" aria-hidden="true"></div><div class="beam" aria-hidden="true" style="animation-delay:2.4s"></div>
         <span class="demo-live"><span class="pulse-dot" aria-hidden="true"></span> Live concept</span>
         <div class="demo-body">
@@ -1490,6 +1516,7 @@
       </article>
       <article class="demo-card alive-card reveal">
         <img decoding="async" src="images/img-06-902fe26c94.webp" alt="Luxury black and gold casino lounge with a glowing roulette wheel, cards and chips under an orbit ring" loading="lazy" />
+        <video class="demo-video" muted loop playsinline preload="none" poster="videos/casino-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/casino.mp4" type="video/mp4"></video>
         <div class="dshade" aria-hidden="true"></div><div class="beam" aria-hidden="true" style="animation-delay:4.6s"></div>
         <span class="demo-live"><span class="pulse-dot" aria-hidden="true"></span> Free-play concept</span>
         <div class="demo-body">
@@ -1500,6 +1527,7 @@
       </article>
       <article class="demo-card alive-card reveal">
         <img decoding="async" src="images/img-08-93e497da31.webp" alt="Faceted glass perfume bottle with a gold cap spraying a fine golden mist from its nozzle on a black reflective surface" loading="lazy" />
+        <video class="demo-video" muted loop playsinline preload="none" poster="videos/perfume-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/perfume.mp4" type="video/mp4"></video>
         <div class="dshade" aria-hidden="true"></div><div class="beam" aria-hidden="true" style="animation-delay:6.2s"></div>
         <span class="demo-live"><span class="pulse-dot" aria-hidden="true"></span> Live concept</span>
         <div class="demo-body">
@@ -1518,6 +1546,7 @@
     <div class="split">
       <div class="shield-frame reveal">
         <img decoding="async" loading="lazy" src="images/img-07-876d1244c7.webp" alt="A radiant golden shield of circuit light with a glowing keyhole, standing over a reflective dark floor" />
+        <video class="alive-video" muted loop playsinline preload="none" poster="videos/security-poster.webp" aria-hidden="true" tabindex="-1"><source src="videos/security.mp4" type="video/mp4"></video>
         <div class="scan-grid" aria-hidden="true"></div>
         <span class="shield-ring" aria-hidden="true"></span>
         <span class="shield-ring rev" aria-hidden="true"></span>
@@ -2421,6 +2450,38 @@
   }
   if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) setMotion(true);
   if(btn) btn.addEventListener("click", function(){ setMotion(!document.body.classList.contains("motion-off")); });
+
+  /* live concept videos: play only on screen, respect motion off / data saver */
+  var demoVideos = Array.prototype.slice.call(document.querySelectorAll(".demo-video,.alive-video"));
+  var saveData = !!(navigator.connection && (navigator.connection.saveData ||
+    /(^|-)2g$/.test(navigator.connection.effectiveType || "")));
+  function motionIsOff(){ return document.body.classList.contains("motion-off"); }
+  function syncDemoVideos(){
+    demoVideos.forEach(function(v){
+      if(motionIsOff() || saveData){ v.pause(); v.classList.remove("playing"); }
+      else if(v.dataset.onScreen === "1" && (!v.closest(".world-scene") || v.closest(".world-scene").classList.contains("on"))){
+        if(v.preload === "none") v.preload = "auto";
+        var pr = v.play(); if(pr && pr.catch) pr.catch(function(){});
+      } else { v.pause(); }
+    });
+  }
+  demoVideos.forEach(function(v){
+    v.addEventListener("playing", function(){ v.classList.add("playing"); });
+    v.addEventListener("pause", function(){ if(motionIsOff() || saveData) v.classList.remove("playing"); });
+  });
+  if("IntersectionObserver" in window && !saveData){
+    var vio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ e.target.dataset.onScreen = e.isIntersecting ? "1" : "0"; });
+      syncDemoVideos();
+    }, {threshold:.25});
+    demoVideos.forEach(function(v){ vio.observe(v); });
+  }
+  var _setMotion = setMotion;
+  setMotion = function(off){ _setMotion(off); syncDemoVideos(); };
+  document.querySelectorAll(".world-tab").forEach(function(b){ b.addEventListener("click", function(){ setTimeout(syncDemoVideos,60); }); });
+  setInterval(syncDemoVideos, 1200);
+  if(motionIsOff() || saveData) syncDemoVideos();
+
 
   /* price cards: whole card + per-card CTA copy the package DM keyword */
   function copyText(text, card, copyBtn){
